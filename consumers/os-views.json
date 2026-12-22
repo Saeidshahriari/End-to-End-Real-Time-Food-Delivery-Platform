@@ -9,7 +9,7 @@
     "connection.ssl": "true",
     "connection.ssl.verify.certificate": "false",
     "connection.username": "admin",
-    "connection.password": "Ad@m!n_9xQ#2025",
+    "connection.password": "...",
 
     "index": "views.orders_summary",
     "index.write.method": "upsert",
