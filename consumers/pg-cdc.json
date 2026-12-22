@@ -6,7 +6,7 @@
     "database.hostname": "postgres",
     "database.port": "5432",
     "database.user": "food",
-    "database.password": "Ad@m!n_9xQ#2025",
+    "database.password": "...",
     "database.dbname": "fooddb",
     "topic.prefix": "dbz",
     "plugin.name": "pgoutput",
